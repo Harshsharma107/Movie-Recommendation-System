@@ -1,0 +1,18 @@
+#Core API
+
+fastapi
+uvicorn
+python-dotenv
+httpx
+
+#data & ML (match pickele)
+
+numpy
+scipy
+pandas
+scikit-learn
+joblib
+
+#frontend (Optional)
+
+streamlit

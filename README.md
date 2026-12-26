@@ -2,7 +2,6 @@
 
 A smart movie recommender that suggests movies based on what you like. Search any movie, open its details, and get similar movies using TF-IDF + Genre based recommendations.
 
-Live Demo: https://movie-rec-466x.onrender.com
 
 ## Features
 - Search movies by keyword with suggestions
